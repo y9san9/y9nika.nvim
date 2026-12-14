@@ -39,3 +39,9 @@
     name: (identifier) @y9nika.variable))
 
 (rune_literal) @y9nika.variable
+
+(for_statement
+  (range_clause 
+	left: (expression_list
+      (identifier) @y9nika.variable
+      (identifier) @y9nika.variable)))
