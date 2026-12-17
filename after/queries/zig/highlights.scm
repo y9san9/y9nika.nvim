@@ -1,10 +1,8 @@
 ;; vim: ft=query
 ;; extends
 
-(Decl
-  (VarDecl
-    variable_type_function: (IDENTIFIER) @y9nika.declaration
-    (ErrorUnionExpr)))
+(variable_declaration
+  name: (identifier) @y9nika.declaration)
 
-(FnProto
-  function: (IDENTIFIER) @y9nika.declaration)
+(function_declaration
+  name: (identifier) @y9nika.declaration)
