@@ -37,6 +37,8 @@
 (parameter_list
   (parameter_declaration
     name: (identifier) @y9nika.variable))
+  (variadic parameter_declaration
+    name: (identifier) @y9nika.variable))
 
 (rune_literal) @y9nika.variable
 
